@@ -105,7 +105,7 @@ Un court questionnaire, sans compte et sans saisie au clavier, construit un plan
                 { title: 'Mode réduction', description: 'Un plan optionnel qui diminue le nombre de verres par semaine palier par palier, au rythme de l’utilisateur' },
             ],
             challenges: [
-                { title: 'Hors ligne d’abord, sans compte', problem: 'Garder la boucle quotidienne instantanée et privée tout en sauvegardant le profil et l’historique', solution: 'La logique et l’état vivent sur l’appareil ; l’authentification anonyme Supabase synchronise le profil et les check-ins en arrière-plan, sans compte à créer' },
+                { title: 'Hors ligne d’abord, sans compte', problem: 'Garder la boucle quotidienne instantanée, même sans connexion, tout en sauvegardant le profil et l’historique', solution: 'La logique et l’état vivent sur l’appareil ; l’authentification anonyme Supabase synchronise le profil et les check-ins en arrière-plan, sans compte à créer' },
                 { title: 'Mises à jour rapides et sûres', problem: 'Itérer sur les écrans et les textes sans attendre plusieurs jours de validation App Store à chaque fois', solution: 'EAS Update publie les changements JavaScript à distance en quelques minutes, et une version d’exécution par empreinte garantit qu’une mise à jour n’atteint que les builds natifs compatibles' },
                 { title: 'Abonnement fiable', problem: 'Proposer un essai gratuit de 7 jours sans jamais promettre un essai que le store n’accordera pas, par exemple à un utilisateur qui revient', solution: 'Intégration RevenueCat avec des offres configurées à distance, une vérification d’éligibilité à l’essai avant que le paywall n’affiche sa frise, et la restauration des achats' },
             ],

@@ -105,9 +105,9 @@ A short quiz, with no account and no typing, builds a personalized plan from the
                 { title: 'Cut-back mode', description: 'An optional plan that lowers the weekly number of drinks step by step, at the user’s pace' },
             ],
             challenges: [
-                { title: 'Offline-first, with no account', problem: 'Keeping the daily loop instant and private while saving the user’s profile and history', solution: 'Logic and state live on the device; Supabase anonymous auth syncs the quiz profile and check-ins in the background, with no account to create' },
+                { title: 'Offline-first, with no account', problem: 'Keeping the daily loop instant, even without a connection, while saving the user’s profile and history', solution: 'Logic and state live on the device; Supabase anonymous auth syncs the quiz profile and check-ins in the background, with no account to create' },
                 { title: 'Fast, safe releases', problem: 'Iterating on screens and copy without waiting days for App Store review each time', solution: 'EAS Update ships JavaScript changes over the air in minutes, and a fingerprint runtime version ensures an update only reaches compatible native builds' },
-                { title: 'Reliable subscriptions', problem: 'Offering a 7-day free trial without ever promising a trial the store will not honour, for instance to a returning user', solution: 'RevenueCat integration with offerings configured remotely, a trial eligibility check before the paywall shows its timeline, and purchase restoration' },
+                { title: 'Reliable subscriptions', problem: 'Offering a 7-day free trial without ever promising a trial the store will not honor, for instance to a returning user', solution: 'RevenueCat integration with offerings configured remotely, a trial eligibility check before the paywall shows its timeline, and purchase restoration' },
             ],
         },
         wakeverse: {
