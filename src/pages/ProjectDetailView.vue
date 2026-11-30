@@ -151,7 +151,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import type { Project } from '@/types'
-import { portfolio, streamingMultichat, bulk, optymoRecordSplitter, bobRaoul, ncg, puffless, wakeVerse } from '@/data/projects'
+import { portfolio, streamingMultichat, bulk, optymoRecordSplitter, bobRaoul, ncg, regrove, wakeVerse } from '@/data/projects'
 
 interface Feature { title: string; description: string }
 interface Challenge { title: string; problem: string; solution: string }
@@ -168,7 +168,7 @@ const bySlug: Record<string, { project: Project; contentKey: string; logo?: stri
   'optymo-record-splitter': { project: optymoRecordSplitter, contentKey: 'optymoRecordSplitter' },
   'bob-raoul': { project: bobRaoul, contentKey: 'bobRaoul' },
   'no-copyright-gang': { project: ncg, contentKey: 'noCopyrightGang' },
-  'puffless': { project: puffless, contentKey: 'puffless', logo: '/puffless-icon.png' },
+  'regrove': { project: regrove, contentKey: 'regrove', logo: '/regrove-icon.png' },
   'wakeverse': { project: wakeVerse, contentKey: 'wakeverse', logo: '/wakeverse-icon.png' },
 }
 

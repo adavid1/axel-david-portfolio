@@ -92,22 +92,22 @@ This project demonstrates advanced automation capabilities, including web scrapi
                 { title: 'YouTube API Limitations', problem: "Working within YouTube's API rate limits and upload restrictions", solution: 'Developed intelligent queuing and retry mechanisms to optimize upload success rates' },
             ],
         },
-        puffless: {
-            overview: `Puffless is a Health & Fitness mobile app designed to help people quit vaping by making the process motivating and concrete. Rather than relying on guilt, it turns every vape-free day into visible progress: money saved, nicotine avoided and health benefits that stack up along a recovery timeline.
+        regrove: {
+            overview: `Regrove is a Health & Fitness mobile app that helps people take a 30-day break from alcohol, run as a challenge. It is aimed at young adults who want to drink less, with a motivating, non-medical approach: every alcohol-free day turns into visible progress, from money saved to better sleep and health milestones along a recovery timeline.
 
-The app starts with a short quiz that generates a personalized quit plan based on the user's habits and triggers, then offers two approaches: cold turkey or gradual reduction. A "panic" button triggers a 60-second guided breathing exercise to get through a craving, while a daily-growing "Life Tree" and healing lungs keep motivation alive. Built under my own company (David Services), it works entirely offline, with no account required.`,
+A short quiz, with no account and no typing, builds a personalized plan from the user's drinking habits and triggers. The daily loop then takes over: a "Day N / 30" countdown, a Life Tree that grows with each alcohol-free day, a daily check-in and a craving button that starts a guided breathing exercise. People who would rather drink less than stop can follow a cut-back plan instead. Built under my own company (David Services), for the English-speaking market.`,
             features: [
-                { title: 'Personalized quit plan', description: 'An initial quiz generates a cessation strategy tailored to each person’s habits and triggers' },
-                { title: 'Concrete progress tracking', description: 'Streak counter, money saved, nicotine avoided and health milestones along a timeline' },
-                { title: 'Craving management', description: 'Panic button with a 60-second guided breathing exercise and customizable support notifications' },
-                { title: 'Visual motivation', description: 'A daily-growing Life Tree and healing lungs make recovery tangible' },
-                { title: 'Two quit approaches', description: 'Cold turkey or gradual reduction, depending on the user’s pace' },
-                { title: '100% offline', description: 'Works without a connection or account; progress cards can be shared on social media' },
+                { title: '30-day challenge', description: 'A countdown to day 30, a result screen at the finish line and “Day N / 30” cards to share on social media' },
+                { title: 'Personalized plan', description: 'An onboarding quiz, all taps and steppers, builds a plan from each person’s habits, drinks and triggers' },
+                { title: 'Concrete progress tracking', description: 'Alcohol-free streak, money saved, drinks and calories avoided, and health milestones along a timeline' },
+                { title: 'Craving management', description: 'Craving button with a guided breathing exercise, and reminders at the riskiest times (evenings, weekends, after work)' },
+                { title: 'Visual motivation', description: 'A Life Tree that grows with each alcohol-free day makes the effort tangible' },
+                { title: 'Cut-back mode', description: 'An optional plan that lowers the weekly number of drinks step by step, at the user’s pace' },
             ],
             challenges: [
-                { title: 'Fully offline operation', problem: 'Delivering tracking, plan and stats with no backend and no user account', solution: 'All logic and state are handled locally on the device (MMKV storage), for an instant, privacy-friendly app' },
-                { title: 'Long-term motivation', problem: 'Keeping users engaged well past the first few days, when most quit attempts fail', solution: 'Concrete metrics (money, health), gamification (Life Tree, streaks) and emergency tools to get through cravings' },
-                { title: 'Reliable subscriptions', problem: 'Offering a freemium model without degrading the offline experience', solution: 'RevenueCat integration for subscription management, with status checks and purchase restoration' },
+                { title: 'Offline-first, with no account', problem: 'Keeping the daily loop instant, even without a connection, while saving the user’s profile and history', solution: 'Logic and state live on the device; Supabase anonymous auth syncs the quiz profile and check-ins in the background, with no account to create' },
+                { title: 'Fast, safe releases', problem: 'Iterating on screens and copy without waiting days for App Store review each time', solution: 'EAS Update ships JavaScript changes over the air in minutes, and a fingerprint runtime version ensures an update only reaches compatible native builds' },
+                { title: 'Reliable subscriptions', problem: 'Offering a 7-day free trial without ever promising a trial the store will not honor, for instance to a returning user', solution: 'RevenueCat integration with offerings configured remotely, a trial eligibility check before the paywall shows its timeline, and purchase restoration' },
             ],
         },
         wakeverse: {

@@ -24,18 +24,18 @@ export const unJourEnFrance: Project = {
     year: "2025"
 }
 
-export const puffless: Project = {
-    title: "Puffless",
-    description: "proj.puffless",
-    websiteLink: "https://puffless.axel-david.fr/",
-    appStoreLink: "https://apps.apple.com/fr/app/puffless/id6786660266",
+export const regrove: Project = {
+    title: "Regrove",
+    description: "proj.regrove",
+    websiteLink: "https://regrove.axel-david.fr/",
+    appStoreLink: "https://apps.apple.com/fr/app/regrove/id6786660266",
     stack: [
         "React Native",
         "Expo",
         "TypeScript",
+        "Supabase",
         "RevenueCat",
-        "Zustand",
-        "MMKV",
+        "PostHog",
         "Reanimated",
         "EAS",
     ],

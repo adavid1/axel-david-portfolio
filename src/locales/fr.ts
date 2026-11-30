@@ -57,7 +57,7 @@ export default Object.freeze({
         permis: 'Permis B',
         oneLiner: 'Ingénieur informatique',
         exp: {
-            davidServices: 'Conception et publication de plusieurs applications mobiles sur l\'App Store et Google Play («\u00A0Un Jour en France\u00A0», «\u00A0Puffless\u00A0», «\u00A0WakeVerse\u00A0»)\u00A0: apps React Native, backend serverless, abonnements in-app, gamification et IA.',
+            davidServices: 'Conception et publication de plusieurs applications mobiles sur l\'App Store et Google Play («\u00A0Un Jour en France\u00A0», «\u00A0Regrove\u00A0», «\u00A0WakeVerse\u00A0»)\u00A0: apps React Native, backend serverless, abonnements in-app, gamification et IA.',
             ateme: 'Développement full-stack (Vue, Node, Express, GraphQL) et intégration (Docker, Kubernetes) en équipe Scrum\u00A0; revues de code, tests et optimisation des performances.',
             naval: 'Administration et maintien en condition opérationnelle du logiciel Sage X3 (support N1 à N3), extraction et migration de données vers eBusiness Suite R12, automatisation SQL.',
             fives: 'Développement logiciel (C#, PL/SQL), intégration et configuration d\'outils, support et formation des utilisateurs.',
@@ -75,7 +75,7 @@ export default Object.freeze({
     about: {
         title: 'À propos',
         p1: 'Ingénieur informatique de {age} ans, je construis des applications web et mobiles full-stack depuis {years} ans, de la base de données à l\'interface, jusqu\'au déploiement.',
-        p2: 'Après mes débuts en alternance chez General Electric, puis des missions chez Fives Syleps, Naval Group et Ateme, j\'ai choisi fin 2024 de me consacrer à mes propres projets. J\'ai monté mon auto-entreprise (David Services) et publié plusieurs applications mobiles : « Un Jour en France » sur l\'App Store et Google Play, puis « Puffless » et « WakeVerse » sur l\'App Store, tout en contribuant bénévolement à la plateforme Breizhcard.',
+        p2: 'Après mes débuts en alternance chez General Electric, puis des missions chez Fives Syleps, Naval Group et Ateme, j\'ai choisi fin 2024 de me consacrer à mes propres projets. J\'ai monté mon auto-entreprise (David Services) et publié plusieurs applications mobiles : « Un Jour en France » sur l\'App Store et Google Play, puis « Regrove » et « WakeVerse » sur l\'App Store, tout en contribuant bénévolement à la plateforme Breizhcard.',
         p3: 'J\'aime aussi travailler main dans la main avec l\'IA : Claude et ChatGPT sont devenus de vrais accélérateurs au quotidien, et j\'intègre l\'IA directement dans mes produits. « Un Jour en France » propose par exemple une narration audio générée par IA.',
         p4: 'Je recherche aujourd\'hui un poste en CDI où mettre à profit cette expérience, des grands groupes industriels à mes propres applications menées de bout en bout, au service d\'une équipe et d\'un produit qui ont du sens.',
     },
@@ -242,7 +242,7 @@ export default Object.freeze({
         bobRaoul: 'Un projet fun qui fournit un retour visuel et sonore à chaque fois qu\'une capsule est lancée avec succès dans la tête de Bob',
         ncg: 'Projet d\'automatisation qui simplifie la recherche, le montage et la publication de musiques libres de droits sur YouTube',
         unJourEnFrance: 'Application mobile de culture française au quotidien : un événement historique ou culturel chaque jour, avec un quiz interactif, une narration audio par IA et de la gamification (séries, badges, classement mensuel). Disponible sur l\'App Store et Google Play.',
-        puffless: 'Application mobile d\'aide à l\'arrêt de la vape : plan personnalisé, suivi des économies et de la santé, gestion des cravings et gamification pour rester motivé. Disponible sur l\'App Store.',
+        regrove: 'Application mobile pour faire une pause de 30 jours sans alcool, vécue comme un défi : plan personnalisé, suivi des jours sans alcool, des économies et des bénéfices santé, gestion des envies et gamification pour tenir. Disponible sur l\'App Store.',
         wakeverse: 'Réveil qui remplace le doomscrolling matinal par un verset biblique : alarme fiable même en mode silencieux, versets par thème, streaks et partage, en français et en anglais. Disponible sur l\'App Store.',
     },
 })

@@ -92,22 +92,22 @@ Ce projet illustre des capacités d'automatisation avancées : web scraping, tra
                 { title: 'Limites de l’API YouTube', problem: 'Respecter les limites de débit et les restrictions de mise en ligne de l’API YouTube', solution: 'Files d’attente intelligentes et mécanismes de réessai pour optimiser le taux de réussite des mises en ligne' },
             ],
         },
-        puffless: {
-            overview: `Puffless est une application mobile de santé conçue pour aider à arrêter de vapoter en rendant le sevrage motivant et concret. Plutôt que de culpabiliser, elle transforme chaque jour sans vape en progression visible : économies réalisées, nicotine évitée et bénéfices santé qui s'accumulent au fil d'une frise chronologique.
+        regrove: {
+            overview: `Regrove est une application mobile de santé qui aide à faire une pause de 30 jours sans alcool, vécue comme un défi. Elle s'adresse aux jeunes adultes qui veulent boire moins, avec une approche motivante et non médicale : chaque jour sans alcool devient une progression visible, des économies réalisées au sommeil retrouvé, avec des jalons santé sur une frise de récupération.
 
-L'app démarre par un court questionnaire qui génère un plan de sevrage personnalisé selon les habitudes et les déclencheurs de l'utilisateur, puis propose deux approches : arrêt net ou réduction progressive. Un bouton « panique » déclenche un exercice de respiration guidée de 60 secondes pour passer une envie, tandis qu'un « arbre de vie » qui grandit chaque jour et des poumons qui se régénèrent entretiennent la motivation. Développée sous mon auto-entreprise (David Services), elle fonctionne entièrement hors ligne, sans compte.`,
+Un court questionnaire, sans compte et sans saisie au clavier, construit un plan personnalisé à partir des habitudes de consommation et des déclencheurs de l'utilisateur. La boucle quotidienne prend ensuite le relais : un compte à rebours « Jour N / 30 », un « arbre de vie » qui grandit à chaque jour sans alcool, un check-in quotidien et un bouton anti-envie qui lance un exercice de respiration guidée. Ceux qui préfèrent réduire plutôt qu'arrêter peuvent suivre un plan de réduction. Développée sous mon auto-entreprise (David Services), pour le marché anglophone.`,
             features: [
-                { title: 'Plan de sevrage personnalisé', description: 'Un questionnaire initial génère une stratégie d’arrêt adaptée aux habitudes et aux déclencheurs de chacun' },
-                { title: 'Suivi de progression concret', description: 'Compteur de série, économies réalisées, nicotine évitée et jalons santé sur une frise chronologique' },
-                { title: 'Gestion des envies', description: 'Bouton panique avec respiration guidée de 60 secondes et notifications de soutien personnalisables' },
-                { title: 'Motivation visuelle', description: 'Un arbre de vie qui grandit chaque jour et des poumons qui se régénèrent illustrent les progrès' },
-                { title: 'Deux approches d’arrêt', description: 'Mode arrêt net ou réduction progressive, selon le rythme de l’utilisateur' },
-                { title: '100 % hors ligne', description: 'Fonctionne sans connexion ni création de compte ; cartes de progression partageables sur les réseaux' },
+                { title: 'Défi de 30 jours', description: 'Un compte à rebours jusqu’au jour 30, un écran de résultat à l’arrivée et des cartes « Jour N / 30 » à partager sur les réseaux' },
+                { title: 'Plan personnalisé', description: 'Un questionnaire d’accueil, uniquement en taps et sélecteurs, construit un plan selon les habitudes, les boissons et les déclencheurs de chacun' },
+                { title: 'Suivi de progression concret', description: 'Série de jours sans alcool, économies réalisées, verres et calories évités, et jalons santé sur une frise chronologique' },
+                { title: 'Gestion des envies', description: 'Bouton anti-envie avec respiration guidée, et rappels aux moments les plus à risque (soirées, week-ends, après le travail)' },
+                { title: 'Motivation visuelle', description: 'Un arbre de vie qui grandit à chaque jour sans alcool rend l’effort concret' },
+                { title: 'Mode réduction', description: 'Un plan optionnel qui diminue le nombre de verres par semaine palier par palier, au rythme de l’utilisateur' },
             ],
             challenges: [
-                { title: 'Fonctionnement hors ligne complet', problem: 'Offrir suivi, plan et statistiques sans backend ni compte utilisateur', solution: 'Toute la logique et l’état sont gérés localement sur l’appareil (stockage MMKV), pour une app instantanée et respectueuse de la vie privée' },
-                { title: 'Motivation dans la durée', problem: 'Maintenir l’engagement bien au-delà des premiers jours, moment où la plupart des tentatives échouent', solution: 'Métriques concrètes (argent, santé), gamification (arbre de vie, séries) et outils d’urgence pour passer les moments de craving' },
-                { title: 'Abonnement fiable', problem: 'Proposer un modèle freemium sans dégrader l’expérience hors ligne', solution: 'Intégration RevenueCat pour la gestion des abonnements, avec vérification du statut et restauration des achats' },
+                { title: 'Hors ligne d’abord, sans compte', problem: 'Garder la boucle quotidienne instantanée, même sans connexion, tout en sauvegardant le profil et l’historique', solution: 'La logique et l’état vivent sur l’appareil ; l’authentification anonyme Supabase synchronise le profil et les check-ins en arrière-plan, sans compte à créer' },
+                { title: 'Mises à jour rapides et sûres', problem: 'Itérer sur les écrans et les textes sans attendre plusieurs jours de validation App Store à chaque fois', solution: 'EAS Update publie les changements JavaScript à distance en quelques minutes, et une version d’exécution par empreinte garantit qu’une mise à jour n’atteint que les builds natifs compatibles' },
+                { title: 'Abonnement fiable', problem: 'Proposer un essai gratuit de 7 jours sans jamais promettre un essai que le store n’accordera pas, par exemple à un utilisateur qui revient', solution: 'Intégration RevenueCat avec des offres configurées à distance, une vérification d’éligibilité à l’essai avant que le paywall n’affiche sa frise, et la restauration des achats' },
             ],
         },
         wakeverse: {

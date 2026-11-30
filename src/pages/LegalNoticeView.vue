@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import constants from '@/constants'
-import { unJourEnFrance, puffless, wakeVerse } from '@/data/projects'
+import { unJourEnFrance, regrove, wakeVerse } from '@/data/projects'
 
 const { t } = useI18n({ useScope: 'global' })
 
@@ -10,7 +10,7 @@ const { t } = useI18n({ useScope: 'global' })
 // URL is known (see src/data/projects.ts); otherwise the store is still named,
 // as plain text, so the entry stays complete.
 const publishedApps = computed(() =>
-  [unJourEnFrance, puffless, wakeVerse].map((project) => ({
+  [unJourEnFrance, regrove, wakeVerse].map((project) => ({
     title: project.title,
     stores: [
       { label: t('projects.appStore'), href: project.appStoreLink },

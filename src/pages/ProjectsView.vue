@@ -194,7 +194,7 @@
 </template>
 
 <script setup lang="ts">
-import { portfolio, streamingMultichat, bulk, optymoRecordSplitter, bobRaoul, ncg, unJourEnFrance, puffless, wakeVerse } from '@/data/projects'
+import { portfolio, streamingMultichat, bulk, optymoRecordSplitter, bobRaoul, ncg, unJourEnFrance, regrove, wakeVerse } from '@/data/projects'
 import { breizhcardExp } from '@/data/experiences'
 
 const featuredProjects = [
@@ -227,16 +227,16 @@ const featuredProjects = [
     logoImgClass: 'object-contain p-2 brightness-0',
   },
   {
-    title: puffless.title,
+    title: regrove.title,
     badge: 'projects.badgeMobileIos',
-    year: puffless.year,
-    description: puffless.description,
-    stack: puffless.stack,
-    detailRoute: '/projects/puffless',
-    appStoreLink: puffless.appStoreLink,
+    year: regrove.year,
+    description: regrove.description,
+    stack: regrove.stack,
+    detailRoute: '/projects/regrove',
+    appStoreLink: regrove.appStoreLink,
     playStoreLink: undefined as string | undefined,
-    websiteLink: puffless.websiteLink,
-    logo: '/puffless-icon.png',
+    websiteLink: regrove.websiteLink,
+    logo: '/regrove-icon.png',
     logoWrapClass: '',
     logoImgClass: 'object-cover',
   },
