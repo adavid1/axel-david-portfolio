@@ -57,7 +57,7 @@ export default Object.freeze({
         permis: 'Driving licence (cat. B)',
         oneLiner: 'IT Engineer',
         exp: {
-            davidServices: 'Designed and shipped several mobile apps on the App Store and Google Play ("Un Jour en France", "Puffless", "WakeVerse"): React Native apps, serverless backends, in-app subscriptions, gamification and AI.',
+            davidServices: 'Designed and shipped several mobile apps on the App Store and Google Play ("Un Jour en France", "Regrove", "WakeVerse"): React Native apps, serverless backends, in-app subscriptions, gamification and AI.',
             ateme: 'Full-stack development (Vue, Node, Express, GraphQL) and integration (Docker, Kubernetes) within a Scrum team; code reviews, testing and performance optimisation.',
             naval: 'Administration and operational maintenance of the Sage X3 software (level 1-3 support), data extraction and migration to eBusiness Suite R12, SQL automation.',
             fives: 'Software development (C#, PL/SQL), tooling integration and configuration, user support and training.',
@@ -75,7 +75,7 @@ export default Object.freeze({
     about: {
         title: 'About',
         p1: 'I\'m a {age}-year-old IT engineer who has been building full-stack web and mobile applications for {years} years, from the database to the interface, all the way to deployment.',
-        p2: 'After starting out on a sandwich course at General Electric, then taking on missions at Fives Syleps, Naval Group and Ateme, I decided in late 2024 to focus on my own projects. I set up my own company (David Services) and shipped several mobile apps: "Un Jour en France" on the App Store and Google Play, then "Puffless" and "WakeVerse" on the App Store, while volunteering on the Breizhcard platform.',
+        p2: 'After starting out on a sandwich course at General Electric, then taking on missions at Fives Syleps, Naval Group and Ateme, I decided in late 2024 to focus on my own projects. I set up my own company (David Services) and shipped several mobile apps: "Un Jour en France" on the App Store and Google Play, then "Regrove" and "WakeVerse" on the App Store, while volunteering on the Breizhcard platform.',
         p3: 'I also love working hand in hand with AI: Claude and ChatGPT have become real daily accelerators, and I integrate AI directly into my products. "Un Jour en France", for instance, features AI-generated audio narration.',
         p4: 'I\'m now looking for a permanent role (CDI) where I can bring this experience, from large industrial groups to my own apps shipped end to end, to a team and a product that matter.',
     },
@@ -242,7 +242,7 @@ export default Object.freeze({
         bobRaoul: "A fun project providing visual and audio feedback whenever a cap is successfully thrown in Bob's head",
         ncg: 'Automation project that streamlines the process of sourcing, editing, and publishing royalty-free music content to YouTube',
         unJourEnFrance: 'Daily French culture mobile app: a historical or cultural event every day, with an interactive quiz, AI audio narration and gamification (streaks, badges, monthly leaderboard). Live on the App Store and Google Play.',
-        puffless: 'Mobile app to help quit vaping: personalized quit plan, money-saved and health tracking, craving management and gamification to stay motivated. Live on the App Store.',
+        regrove: 'Mobile app to take a 30-day break from alcohol, run as a challenge: personalized plan, tracking of alcohol-free days, money saved and health benefits, craving management and gamification to keep going. Live on the App Store.',
         wakeverse: 'Alarm clock that replaces morning doomscrolling with a Bible verse: reliable alarm even on silent, verses by theme, streaks and sharing, in English and French. Live on the App Store.',
     },
 })
