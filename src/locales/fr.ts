@@ -12,7 +12,7 @@ export default Object.freeze({
     iutSchoolName: 'IUT de Saint-Nazaire',
     utbmSchoolName: 'Université de Technologie de Belfort-Montbéliard',
     utbmSchoolTitle: 'Ingénieur Informatique par apprentissage',
-    geApprenticeshipTitle: 'Apprenti Ingénieur Informatique',
+    geApprenticeshipTitle: 'Développeur C# / WPF (apprenti ingénieur)',
     fivesSylepsMissionTitle: 'Développeur de bases de données',
     fullStackDeveloper: 'Développeur Full Stack',
     dbAdminAndDev: 'Administrateur et Développeur de BDD',
