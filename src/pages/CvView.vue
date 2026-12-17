@@ -24,11 +24,11 @@ import '@fontsource/inter/500.css'
 import '@fontsource/inter/600.css'
 import '@fontsource/inter/700.css'
 
-const { t, locale } = useI18n({ useScope: 'global' })
+const { t, tm, rt, locale } = useI18n({ useScope: 'global' })
 
 // Most-recent-first. Each entry pairs the shared Experience data with a
-// CV-specific one-sentence summary (cv.exp.*) — short enough that the whole
-// document still fits on a single A4 page.
+// CV-specific summary (cv.exp.*), either one sentence or a short list of
+// labelled highlights, kept brief so the document still fits on one A4 page.
 const proExperiences = [
   { exp: davidServicesExp, summaryKey: 'cv.exp.davidServices' },
   { exp: atemeMission, summaryKey: 'cv.exp.ateme' },
@@ -38,6 +38,15 @@ const proExperiences = [
   { exp: breizhcardExp, summaryKey: 'cv.exp.breizhcard' },
 ]
 const education = [utbmSchool, iutSchool]
+
+interface Highlight {
+  label: string
+  text: string
+}
+const highlights = (key: string): Highlight[] => {
+  const message: unknown = tm(key)
+  return Array.isArray(message) ? (message as Highlight[]) : []
+}
 
 const years = computed(() => yearsSince(constants.careerStart))
 const age = computed(() => yearsSince(constants.birthDate))
@@ -285,7 +294,12 @@ onBeforeUnmount(() => {
                 </h3>
                 <span class="shrink-0 text-[11px] font-medium text-gray-500">{{ dateRange(exp.startDate, exp.endDate) }}</span>
               </div>
-              <p class="mt-1 text-[11.5px] leading-relaxed text-gray-600">{{ $t(summaryKey) }}</p>
+              <ul v-if="highlights(summaryKey).length" class="mt-1 list-disc space-y-0.5 pl-3.5 text-[11.5px] leading-relaxed text-gray-600 marker:text-slate-400">
+                <li v-for="(item, i) in highlights(summaryKey)" :key="i">
+                  <span class="font-semibold text-gray-700">{{ rt(item.label) }}{{ locale === 'fr' ? '\u00A0' : '' }}:</span> {{ rt(item.text) }}
+                </li>
+              </ul>
+              <p v-else class="mt-1 text-[11.5px] leading-relaxed text-gray-600">{{ $t(summaryKey) }}</p>
               <p v-if="exp.stack && exp.stack.length" class="mt-1 text-[10.5px] italic text-gray-400">
                 {{ exp.stack.join(' · ') }}
               </p>
