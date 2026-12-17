@@ -98,10 +98,10 @@ export const atemeMission: Experience = {
 }
 
 export const davidServicesExp: Experience = {
-    title: "mobileFullStackDeveloperTitle",
+    title: "mobileAppPublisherTitle",
     company: "David Services",
     location: "Saint-Nazaire, France",
-    startDate: "01-07-2025",
+    startDate: "01-01-2025",
     endDate: null,
     description: "exp.davidServices",
     stack: [

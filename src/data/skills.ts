@@ -14,7 +14,7 @@ export const skillGroups: SkillGroup[] = [
     },
     {
         labelKey: 'skills.groups.frontend',
-        items: ['Vue.js', 'Nuxt', 'React Native', 'Expo', 'Tailwind CSS'],
+        items: ['Vue.js', 'Nuxt', 'React', 'React Native', 'Expo', 'Tailwind CSS'],
     },
     {
         labelKey: 'skills.groups.backend',

@@ -16,7 +16,7 @@ export default Object.freeze({
     fivesSylepsMissionTitle: 'Développeur de bases de données',
     fullStackDeveloper: 'Développeur Full Stack',
     dbAdminAndDev: 'Administrateur et Développeur de BDD',
-    mobileFullStackDeveloperTitle: 'Développeur Full Stack Mobile',
+    mobileAppPublisherTitle: 'Développeur et éditeur d\'apps',
 
     common: {
         present: 'Aujourd\'hui',
@@ -57,7 +57,12 @@ export default Object.freeze({
         permis: 'Permis B',
         oneLiner: 'Ingénieur informatique',
         exp: {
-            davidServices: 'Conception et publication de plusieurs applications mobiles sur l\'App Store et Google Play («\u00A0Un Jour en France\u00A0», «\u00A0Regrove\u00A0», «\u00A0WakeVerse\u00A0»)\u00A0: apps React Native, backend serverless, abonnements in-app, gamification et IA.',
+            davidServices: [
+                { label: 'Produit', text: '3 applications mobiles conçues, développées et publiées en autonomie\u00A0: «\u00A0Un Jour en France\u00A0» (App Store et Google Play), «\u00A0Regrove\u00A0» et «\u00A0WakeVerse\u00A0» (App Store).' },
+                { label: 'Technique', text: 'React Native, backend serverless, abonnements in-app, tests automatisés et CI/CD.' },
+                { label: 'Mise sur le marché', text: 'validation par les stores, fiches produit, conformité RGPD selon les pays.' },
+                { label: 'Pilotage et marketing', text: 'feuille de route, budget, campagnes TikTok Ads, réseaux sociaux et analyse des conversions.' },
+            ],
             ateme: 'Développement full-stack (Vue, Node, Express, GraphQL) et intégration (Docker, Kubernetes) en équipe Scrum\u00A0; revues de code, tests et optimisation des performances.',
             naval: 'Administration et maintien en condition opérationnelle du logiciel Sage X3 (support N1 à N3), extraction et migration de données vers eBusiness Suite R12, automatisation SQL.',
             fives: 'Développement logiciel (C#, PL/SQL), intégration et configuration d\'outils, support et formation des utilisateurs.',
@@ -228,7 +233,10 @@ export default Object.freeze({
         breizhcard: `Plateforme SaaS de carte de visite en bois connectée (NFC + QR code) : conception produit, développement full-stack, e-commerce et déploiement.`,
         davidServices: `Mes propres applications mobiles, développées en auto-entreprise 🚀
 - Conception, développement et publication de plusieurs applications mobiles cross-platform, dont « Un Jour en France » (disponible sur l'App Store et Google Play)
-- Maîtrise de bout en bout : application mobile, backend serverless, abonnements in-app, pipeline de contenu et publication sur les stores
+- Maîtrise de bout en bout : application mobile, backend serverless, abonnements in-app et pipeline de contenu
+- Tests automatisés et CI/CD sur chaque application
+- Mise sur le marché : fiches produit, validation par l'App Store et Google Play, conformité RGPD et consentement selon les pays
+- Pilotage et marketing : feuille de route, budget, campagnes TikTok Ads, réseaux sociaux et analyse des conversions
 - Produit freemium complet avec « Un Jour en France » : contenu quotidien, quiz, gamification (séries, badges, classement mensuel) et narration audio par IA
 - Accès Premium et statut d'abonnement infalsifiables, vérifiés côté serveur`,
     },

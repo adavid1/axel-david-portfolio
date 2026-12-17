@@ -16,7 +16,7 @@ export default Object.freeze({
     fivesSylepsMissionTitle: 'Database Developer',
     fullStackDeveloper: 'Full Stack Developer',
     dbAdminAndDev: 'Database Admin & Developer',
-    mobileFullStackDeveloperTitle: 'Mobile Full Stack Developer',
+    mobileAppPublisherTitle: 'Mobile App Developer & Publisher',
 
     common: {
         present: 'Present',
@@ -57,7 +57,12 @@ export default Object.freeze({
         permis: 'Driving licence (cat. B)',
         oneLiner: 'IT Engineer',
         exp: {
-            davidServices: 'Designed and shipped several mobile apps on the App Store and Google Play ("Un Jour en France", "Regrove", "WakeVerse"): React Native apps, serverless backends, in-app subscriptions, gamification and AI.',
+            davidServices: [
+                { label: 'Product', text: '3 mobile apps designed, built and published single-handedly: "Un Jour en France" (App Store and Google Play), "Regrove" and "WakeVerse" (App Store).' },
+                { label: 'Engineering', text: 'React Native, serverless backends, in-app subscriptions, automated tests, CI/CD.' },
+                { label: 'Go-to-market', text: 'store reviews, product listings, GDPR compliance and per-country consent.' },
+                { label: 'Management and marketing', text: 'roadmap, budget, TikTok Ads campaigns, conversion analysis.' },
+            ],
             ateme: 'Full-stack development (Vue, Node, Express, GraphQL) and integration (Docker, Kubernetes) within a Scrum team; code reviews, testing and performance optimisation.',
             naval: 'Administration and operational maintenance of the Sage X3 software (level 1-3 support), data extraction and migration to eBusiness Suite R12, SQL automation.',
             fives: 'Software development (C#, PL/SQL), tooling integration and configuration, user support and training.',
@@ -228,7 +233,10 @@ export default Object.freeze({
         breizhcard: `SaaS platform for connected wooden business cards (NFC + QR code): product design, full-stack development, e-commerce and deployment.`,
         davidServices: `My own mobile apps, built through my one-person business (auto-entreprise) 🚀
 - Designed, developed and published several cross-platform mobile apps, including "Un Jour en France" (live on the App Store and Google Play)
-- End-to-end ownership: mobile app, serverless backend, in-app subscriptions, content pipeline and store releases
+- End-to-end ownership: mobile app, serverless backend, in-app subscriptions and content pipeline
+- Automated tests and CI/CD on every app
+- Go-to-market: product listings, App Store and Google Play reviews, GDPR compliance and per-country consent
+- Management and marketing: roadmap, budget, TikTok Ads campaigns, social media and conversion analysis
 - Built a full freemium product with "Un Jour en France": daily content, quizzes, gamification (streaks, badges, monthly leaderboard) and AI audio narration
 - Enforced Premium access and tamper-proof subscription status at the server level`,
     },
