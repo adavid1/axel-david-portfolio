@@ -227,7 +227,7 @@ export default Object.freeze({
 - Automated daily SQL data extractions using Visual Basic`,
         ateme: `REMOTE 💻 · Via Astek
 - Development across the stack: frontend (VueJs), backend (NodeJs, Express, GraphQL), integration (Docker, Kubernetes)
-- C#/.NET driver updates for the legacy version of the product, still used by some customers
+- C#/.NET driver updates for the legacy version of the product
 - Participated in scrum ceremonies: sprint planning, daily standups, sprint reviews, retrospectives
 - Code quality and best practices: code reviews, testing (Jest, pytest), documentation writing
 - Problem solving and troubleshooting: debugging, performance optimization`,

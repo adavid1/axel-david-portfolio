@@ -227,7 +227,7 @@ export default Object.freeze({
 - Automatisation des extractions SQL quotidiennes en Visual Basic`,
         ateme: `TÉLÉTRAVAIL 💻 · Via Astek
 - Développement full-stack : frontend (VueJs), backend (NodeJs, Express, GraphQL), intégration (Docker, Kubernetes)
-- Mises à jour de drivers en C#/.NET pour la version historique du produit, encore utilisée par certains clients
+- Mises à jour de drivers en C#/.NET pour la version historique du produit
 - Participation aux cérémonies scrum : sprint planning, dailys, revues de sprint, rétrospectives
 - Qualité de code et bonnes pratiques : revues de code, tests (Jest, pytest), rédaction de documentation
 - Résolution de problèmes : débogage, optimisation des performances`,
