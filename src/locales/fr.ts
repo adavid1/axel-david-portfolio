@@ -63,10 +63,10 @@ export default Object.freeze({
                 { label: 'Mise sur le marché', text: 'validation par les stores, fiches produit, conformité RGPD selon les pays.' },
                 { label: 'Pilotage et marketing', text: 'feuille de route, budget, campagnes TikTok Ads, réseaux sociaux et analyse des conversions.' },
             ],
-            ateme: 'Développement full-stack (Vue, Node, Express, GraphQL) et intégration (Docker, Kubernetes) en équipe Scrum\u00A0; revues de code, tests et optimisation des performances.',
+            ateme: 'Développement full-stack (Vue, Node, Express, GraphQL) et intégration (Docker, Kubernetes) en équipe Scrum\u00A0; mises à jour de drivers en C#/.NET pour la version historique du produit\u00A0; revues de code, tests et optimisation des performances.',
             naval: 'Administration et maintien en condition opérationnelle du logiciel Sage X3 (support N1 à N3), extraction et migration de données vers eBusiness Suite R12, automatisation SQL.',
-            fives: 'Développement logiciel (C#, PL/SQL), intégration et configuration d\'outils, support et formation des utilisateurs.',
-            ge: 'Développement d\'applications de dématérialisation (C#, WPF) et des bases de données associées, en lien direct avec les utilisateurs et en méthodologie agile.',
+            fives: 'Développement logiciel (C#/.NET, PL/SQL), intégration et configuration d\'outils, support et formation des utilisateurs.',
+            ge: 'Développement d\'applications de dématérialisation (C#/.NET, WPF) et des bases de données associées, en lien direct avec les utilisateurs et en méthodologie agile.',
             breizhcard: 'Développement full-stack (Nuxt, Vue, Node, MongoDB, Stripe) de la plateforme SaaS de carte de visite connectée (NFC + QR code), du produit au déploiement.',
         },
     },
@@ -203,7 +203,7 @@ export default Object.freeze({
         utbm: `- Systèmes informatiques complexes : analyse, spécification, conception, modélisation, développement, administration et industrialisation
 - Gestion de projet et leadership · droit · marketing · communication · finance`,
         ge: `Alternance avec l'UTBM · TÉLÉTRAVAIL 💻
-- Développement d'applications pour supprimer l'usage du papier (C#, WPF)
+- Développement d'applications pour supprimer l'usage du papier (C#/.NET, WPF)
 - Création des bases de données liées aux applications (SQL, MS SQL Server)
 - Travail direct avec les utilisateurs finaux
 - Méthodologies agiles pour structurer les projets
@@ -211,7 +211,7 @@ export default Object.freeze({
 - Formation des utilisateurs
 - Rédaction de documentation structurelle`,
         fives: `TÉLÉTRAVAIL 💻 · Via Astek
-- Développement logiciel (C#, PL/SQL)
+- Développement logiciel (C#/.NET, PL/SQL)
 - Intégration d'outils
 - Configuration logicielle
 - Support et formation
@@ -227,6 +227,7 @@ export default Object.freeze({
 - Automatisation des extractions SQL quotidiennes en Visual Basic`,
         ateme: `TÉLÉTRAVAIL 💻 · Via Astek
 - Développement full-stack : frontend (VueJs), backend (NodeJs, Express, GraphQL), intégration (Docker, Kubernetes)
+- Mises à jour de drivers en C#/.NET pour la version historique du produit
 - Participation aux cérémonies scrum : sprint planning, dailys, revues de sprint, rétrospectives
 - Qualité de code et bonnes pratiques : revues de code, tests (Jest, pytest), rédaction de documentation
 - Résolution de problèmes : débogage, optimisation des performances`,

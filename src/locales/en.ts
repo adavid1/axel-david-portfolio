@@ -63,10 +63,10 @@ export default Object.freeze({
                 { label: 'Go-to-market', text: 'store reviews, product listings, GDPR compliance and per-country consent.' },
                 { label: 'Management and marketing', text: 'roadmap, budget, TikTok Ads campaigns, conversion analysis.' },
             ],
-            ateme: 'Full-stack development (Vue, Node, Express, GraphQL) and integration (Docker, Kubernetes) within a Scrum team; code reviews, testing and performance optimisation.',
+            ateme: 'Full-stack development (Vue, Node, Express, GraphQL) and integration (Docker, Kubernetes) within a Scrum team; C#/.NET driver updates for the legacy version of the product; code reviews, testing and performance optimisation.',
             naval: 'Administration and operational maintenance of the Sage X3 software (level 1-3 support), data extraction and migration to eBusiness Suite R12, SQL automation.',
-            fives: 'Software development (C#, PL/SQL), tooling integration and configuration, user support and training.',
-            ge: 'Built paperless applications (C#, WPF) and their underlying databases, working directly with end users in an agile setup.',
+            fives: 'Software development (C#/.NET, PL/SQL), tooling integration and configuration, user support and training.',
+            ge: 'Built paperless applications (C#/.NET, WPF) and their underlying databases, working directly with end users in an agile setup.',
             breizhcard: 'Full-stack development (Nuxt, Vue, Node, MongoDB, Stripe) of the connected business-card SaaS platform (NFC + QR code), from product to deployment.',
         },
     },
@@ -203,7 +203,7 @@ export default Object.freeze({
         utbm: `- Complex computer systems: analysis, specification, design, modeling, development, administration, and industrialization
 - Project management and leadership · law · marketing · communication · finance`,
         ge: `Sandwich course with UTBM · REMOTE 💻
-- Developed applications to eliminate paper usage (C#, WPF)
+- Developed applications to eliminate paper usage (C#/.NET, WPF)
 - Created databases related to the applications (SQL, MS SQL Server)
 - Worked directly with end-users
 - Used agile methodologies to structure projects
@@ -211,7 +211,7 @@ export default Object.freeze({
 - Trained users
 - Wrote structural documentation`,
         fives: `REMOTE 💻 · Via Astek
-- Software development (C#, PL/SQL)
+- Software development (C#/.NET, PL/SQL)
 - Integration of tools
 - Software configuration
 - Support and training
@@ -227,6 +227,7 @@ export default Object.freeze({
 - Automated daily SQL data extractions using Visual Basic`,
         ateme: `REMOTE 💻 · Via Astek
 - Development across the stack: frontend (VueJs), backend (NodeJs, Express, GraphQL), integration (Docker, Kubernetes)
+- C#/.NET driver updates for the legacy version of the product
 - Participated in scrum ceremonies: sprint planning, daily standups, sprint reviews, retrospectives
 - Code quality and best practices: code reviews, testing (Jest, pytest), documentation writing
 - Problem solving and troubleshooting: debugging, performance optimization`,
